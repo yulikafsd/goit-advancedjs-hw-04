@@ -4,15 +4,18 @@
   | default @import url()
   |============================
 */
+
+/* Libraries styles */
+@import url('izitoast/dist/css/iziToast.min.css');
+@import url('simplelightbox/dist/simple-lightbox.min.css');
+
 /* Common styles */
 @import url('./reset.css');
 @import url('./base.css');
-@import url('./container.css');
-@import url('./animations.css');
 
 /* Sections style */
-@import url('./header.css');
-@import url('./vite-promo.css');
-@import url('./badges.css');
-@import url('./back-link.css');
-@import url('./footer.css');
+@import url('./container.css');
+@import url('./loader.css');
+@import url('./form.css');
+@import url('./buttons.css');
+@import url('./gallery.css');

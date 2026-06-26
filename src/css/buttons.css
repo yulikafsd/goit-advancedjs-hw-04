@@ -1,0 +1,29 @@
+.button {
+    padding: 8px 16px;
+    border-radius: 8px;
+    background-color: #4e75ff;
+    font-family: inherit;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: #fff;
+    transition: background-color 250ms ease-in-out;
+    
+    &:hover {
+        background-color: #6c8cff;
+    }
+}
+
+.submit-button {
+    letter-spacing: 0.04em;
+}
+
+.load-more-button {
+    display: none;
+    align-self: center;
+    letter-spacing: 0.65px;
+
+    &.visible {
+        display: block;
+    }
+}
